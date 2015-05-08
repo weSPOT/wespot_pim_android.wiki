@@ -10,7 +10,7 @@ http://inquiry.wespot.net.
 
 ## Download PIM from the play store
 In the meantime you can start with the Personal Inquiry Manager:
-1. Download the PIM from
-Android: https://play.google.com/store/apps/details?id=net.wespot.pim
+
+1. Download the PIM from (Android): https://play.google.com/store/apps/details?id=net.wespot.pim
 2. Install it on your personal device
 3. If you already signed up in ELGG. Login with the same credentials on the PIM.
