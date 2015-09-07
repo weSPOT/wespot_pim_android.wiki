@@ -1,2 +1,2 @@
-# Introduction
-Welcome to the Personal Inquiry Manager (PIM) repository.
+# About the Personal Inquiry Manager
+The consortium will build a personal inquiry manager available on main mobile platforms (iOS, Android) as free apps supporting learner’s in a self-directed approach for creating personal inquiry projects on mobiles as also managing there existing on-going inquiry projects. The personal inquiry manager will also be the central Hub for personal badges and mobile profile access and networking.
