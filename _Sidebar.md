@@ -1,3 +1,5 @@
 [Home](home)
-[Users](weSPOT-developer:-How-compile-the-PIM-code)
-[Developers](todo)
+
+[Users](https://github.com/weSPOT/pim_android/wiki/weSPOT-user:-How-to-use-PIM%3F)
+
+[Developers](https://github.com/weSPOT/pim_android/wiki/weSPOT-developer:-How-compile-the-PIM-code)
