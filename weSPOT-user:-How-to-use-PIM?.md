@@ -6,7 +6,7 @@ Welcome to the Personal Inquiry Manager (PIM) repository. This wiki will explain
 http://wespot-arlearn.appspot.com/Account.jsp  
 2.	Login with your weSPOT account here:
 http://inquiry.wespot.net. 
-3.	Search the desired inquiry. Either use the search functionality placed at the top right or list all the available inquiries and select one.
+3.	Search the desired inquiry. Either use the search functionality placed at the top right or list all the available inquiries
 4.	Enter the inquiry and click _Join Inquiry_ to start.
 
 
